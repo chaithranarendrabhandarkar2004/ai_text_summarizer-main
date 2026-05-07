@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers<5.0.0
+torch
+python-multipart
+pdfminer.six
+tf-keras
